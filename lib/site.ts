@@ -5,7 +5,7 @@ export const SITE = {
   whatsappNumber: "59175940841",
   phoneDisplay: "+591 75940841",
   whatsappMessage:
-    "Hola, quiero pedir una demo de AdmiCash para mi negocio.",
+    "Hola, quiero solicitar una demo de AdmiCash para mi negocio.",
   email: "jairo.montano@admicash.com",
   location: "Bolivia",
 } as const;

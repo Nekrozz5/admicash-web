@@ -63,7 +63,7 @@ export function Navbar() {
           )}
         >
           <MessageCircle className="size-4" aria-hidden="true" />
-          <span className="hidden sm:inline">Pedir demo</span>
+          <span className="hidden sm:inline">Solicitar una demo</span>
           <span className="sm:hidden">Demo</span>
         </a>
       </div>

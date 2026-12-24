@@ -11,13 +11,13 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: "AdmiCash — Control de caja e inventario para pequeños negocios en Bolivia",
+  title: "AdmiCash — Punto de venta en la nube para cafeterías, restaurantes y comercios en Bolivia",
   description:
-    "Sistema POS local-first para cafeterías, tiendas y comercios que no emiten factura. Arqueo separado de Efectivo y QR, inventario con Costo Promedio Ponderado (CPP) y control de roles.",
+    "Controla tu caja y descubre qué productos te dejan más margen. Sistema POS en la nube accesible desde el navegador con control de cajas, inventario automático, recetas, simulador de rentabilidad y reportes.",
   openGraph: {
-    title: "AdmiCash — Control total de tu caja e inventario",
+    title: "AdmiCash — Controla tu caja y descubre qué productos te dejan más margen",
     description:
-      "Cuadra Efectivo y QR por separado, calcula tu margen real con CPP y sigue cobrando aunque falle internet.",
+      "Punto de venta en la nube para cafeterías, restaurantes y comercios en Bolivia. Pagos en efectivo, QR y mixtos, inventario automático y análisis de rentabilidad.",
     url: SITE.url,
     siteName: SITE.name,
     locale: "es_BO",

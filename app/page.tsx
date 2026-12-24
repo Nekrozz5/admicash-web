@@ -7,6 +7,7 @@ import {
   FaqSection,
   FeaturesSection,
   HowItWorksSection,
+  ThreeQuestionsSection,
 } from "@/components/landing/sections";
 import { buttonVariants } from "@/components/ui/button";
 import { getWhatsAppUrl } from "@/lib/site";
@@ -60,18 +61,12 @@ export default function Home() {
               </div>
 
               <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-muted">
-                <li className="inline-flex items-center gap-1.5">
-                  <Check className="size-4 text-emerald-brand" aria-hidden="true" />
-                  Funciona sin internet
-                </li>
-                <li className="inline-flex items-center gap-1.5">
-                  <Check className="size-4 text-emerald-brand" aria-hidden="true" />
-                  Sin facturación compleja
-                </li>
-                <li className="inline-flex items-center gap-1.5">
-                  <Check className="size-4 text-emerald-brand" aria-hidden="true" />
-                  Arqueo Efectivo y QR
-                </li>
+                {content.hero.puntos.map((punto) => (
+                  <li key={punto} className="inline-flex items-center gap-1.5">
+                    <Check className="size-4 text-emerald-brand" aria-hidden="true" />
+                    {punto}
+                  </li>
+                ))}
               </ul>
             </div>
 
@@ -81,6 +76,7 @@ export default function Home() {
           </div>
         </section>
 
+        <ThreeQuestionsSection data={content.tresPreguntas} />
         <FeaturesSection features={content.features} />
         <AboutSection data={content.quienesSomos} />
         <HowItWorksSection

@@ -1,13 +1,17 @@
 import {
-  Banknote,
+  Boxes,
   Calculator,
   Check,
+  FileSpreadsheet,
+  LayoutGrid,
   Mail,
   MessageCircle,
   Phone,
-  ShieldCheck,
+  ShoppingCart,
   Store,
-  WifiOff,
+  TrendingUp,
+  UtensilsCrossed,
+  Wallet,
 } from "lucide-react";
 import {
   Accordion,
@@ -23,6 +27,12 @@ import { cn } from "cn";
 interface FeatureItem {
   titulo: string;
   descripcion: string;
+}
+
+interface TresPreguntasData {
+  titulo: string;
+  subtitulo: string;
+  items: { pregunta: string; respuesta: string }[];
 }
 
 interface QuienesSomosData {
@@ -43,7 +53,45 @@ interface FaqItem {
   respuesta: string;
 }
 
-const FEATURE_ICONS = [Banknote, Calculator, ShieldCheck, WifiOff];
+const FEATURE_ICONS = [
+  ShoppingCart,
+  Wallet,
+  Boxes,
+  UtensilsCrossed,
+  TrendingUp,
+  Calculator,
+  LayoutGrid,
+  FileSpreadsheet,
+];
+
+export function ThreeQuestionsSection({ data }: { data: TresPreguntasData }) {
+  return (
+    <section className="border-t border-border bg-emerald-soft/45 py-16 sm:py-20">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="max-w-2xl">
+          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            {data.titulo}
+          </h2>
+          <p className="mt-3 text-base text-ink-muted">{data.subtitulo}</p>
+        </div>
+
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          {data.items.map((item) => (
+            <div
+              key={item.pregunta}
+              className="rounded-xl border border-border bg-white p-6"
+            >
+              <h3 className="text-lg font-bold text-ink">{item.pregunta}</h3>
+              <p className="mt-2.5 text-sm leading-relaxed text-ink-muted sm:text-base">
+                {item.respuesta}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
 
 export function FeaturesSection({ features }: { features: FeatureItem[] }) {
   return (
@@ -51,11 +99,11 @@ export function FeaturesSection({ features }: { features: FeatureItem[] }) {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <h2 className="text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-            Todo lo que necesitas en el mostrador, sin complicaciones
+            Todo en una sola plataforma desde el navegador
           </h2>
           <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
-            Diseñado para resolver los cuatro problemas que más tiempo y dinero le
-            cuestan a un negocio pequeño cada semana.
+            Integra ventas, inventario, administración y análisis de rentabilidad para
+            tu cafetería, restaurante o comercio.
           </p>
         </div>
 
@@ -99,7 +147,7 @@ export function AboutSection({ data }: { data: QuienesSomosData }) {
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-emerald-100/90">
               {data.subtitulo}
             </p>
-            <div className="mt-8 space-y-5 max-w-xl text-base leading-relaxed text-white/80">
+            <div className="mt-8 max-w-xl space-y-5 text-base leading-relaxed text-white/80">
               {data.parrafos.map((parrafo) => (
                 <p key={parrafo}>{parrafo}</p>
               ))}
@@ -142,7 +190,8 @@ export function HowItWorksSection({
             Cómo funciona en el día a día
           </h2>
           <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
-            Tres pasos simples para empezar a cobrar con orden desde el primer turno.
+            Tres pasos simples para controlar tu caja, inventario y márgenes desde el
+            primer turno.
           </p>
         </div>
 
@@ -167,7 +216,7 @@ export function HowItWorksSection({
 
         <div className="mt-14 rounded-xl border border-border bg-white px-6 py-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
           <div className="flex items-center gap-2.5 text-sm font-semibold text-ink">
-            <Store className="size-4 text-emerald-brand shrink-0" aria-hidden="true" />
+            <Store className="size-4 shrink-0 text-emerald-brand" aria-hidden="true" />
             Ideal para:
           </div>
           <ul className="mt-3 flex flex-wrap gap-2 sm:mt-0 sm:justify-end">
@@ -226,14 +275,12 @@ export function CtaAndFooter() {
               Mira AdmiCash funcionando con tu tipo de negocio
             </h2>
             <p className="mt-3 text-base text-ink-muted">
-              Escríbenos por WhatsApp y te mostramos cómo cargar tus productos, cobrar
-              en mostrador y cerrar tu caja sin descuadres.
+              Escríbenos por WhatsApp y te mostramos cómo controlar tu caja, tus
+              recetas y la rentabilidad de tus productos.
             </p>
           </div>
           <a
-            href={getWhatsAppUrl(
-              "Hola, quiero ver una demo de AdmiCash y consultar cómo implementarlo en mi negocio."
-            )}
+            href={getWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
             className={cn(
@@ -242,7 +289,7 @@ export function CtaAndFooter() {
             )}
           >
             <MessageCircle className="size-5" aria-hidden="true" />
-            Hablar por WhatsApp
+            Solicitar una demo
           </a>
         </div>
       </section>
@@ -253,7 +300,8 @@ export function CtaAndFooter() {
             <div>
               <BrandMark heightClass="h-10" />
               <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-muted">
-                Control de caja e inventario local-first para pequeños negocios en {SITE.location}.
+                Sistema de punto de venta en la nube para cafeterías, restaurantes y
+                comercios en {SITE.location}.
               </p>
             </div>
 
@@ -291,7 +339,7 @@ export function CtaAndFooter() {
                     href={`mailto:${SITE.email}`}
                     className="inline-flex items-center gap-2 hover:text-ink"
                   >
-                    <Mail className="size-4 text-emerald-brand shrink-0" aria-hidden="true" />
+                    <Mail className="size-4 shrink-0 text-emerald-brand" aria-hidden="true" />
                     {SITE.email}
                   </a>
                 </li>
@@ -302,7 +350,7 @@ export function CtaAndFooter() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 hover:text-ink"
                   >
-                    <Phone className="size-4 text-emerald-brand shrink-0" aria-hidden="true" />
+                    <Phone className="size-4 shrink-0 text-emerald-brand" aria-hidden="true" />
                     WhatsApp: {SITE.phoneDisplay}
                   </a>
                 </li>

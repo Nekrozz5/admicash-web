@@ -1,93 +1,132 @@
 {
   "hero": {
-    "badge": "Software de caja e inventario para Bolivia",
-    "titulo": "Control total de tu caja e inventario, sin descuadres entre Efectivo y QR",
-    "subtitulo": "El sistema POS local-first diseñado para cafeterías, tiendas y comercios que no facturan. Cuadra turnos en minutos y conoce tu ganancia real.",
-    "ctaPrimario": "Pedir demo por WhatsApp",
-    "ctaSecundario": "Ver características"
+    "badge": "Sistema POS en la nube para Bolivia",
+    "titulo": "Controla tu caja y descubre qué productos te dejan más margen",
+    "subtitulo": "AdmiCash es un sistema de punto de venta en la nube para cafeterías, restaurantes y comercios en Bolivia. Integra ventas, inventario, administración y análisis de rentabilidad en una sola plataforma desde el navegador.",
+    "ctaPrimario": "Solicitar una demo",
+    "ctaSecundario": "Ver funcionalidades",
+    "puntos": [
+      "Accesible desde el navegador",
+      "Pagos en efectivo, QR y mixtos",
+      "Control de cajas, recetas y rentabilidad"
+    ]
+  },
+  "tresPreguntas": {
+    "titulo": "Responde cada día las tres preguntas clave de tu negocio",
+    "subtitulo": "Sin planillas sueltas ni suposiciones al final de la jornada.",
+    "items": [
+      {
+        "pregunta": "¿Cuadró mi caja?",
+        "respuesta": "Detecta faltantes y sobrantes por cajero y turno separando efectivo, QR y pagos mixtos."
+      },
+      {
+        "pregunta": "¿Qué necesito reponer?",
+        "respuesta": "Cada venta descuenta automáticamente los ingredientes y productos utilizados de tu inventario."
+      },
+      {
+        "pregunta": "¿Qué productos me dejan más ganancia?",
+        "respuesta": "Identifica tus productos más rentables, horarios de mayor venta y precios sugeridos."
+      }
+    ]
   },
   "features": [
     {
-      "titulo": "Arqueo exacto: Efectivo y QR separados",
-      "descripcion": "Evita confusiones al final del turno. Registra y concilia el dinero físico en gaveta y las transferencias QR por separado para cuadrar tu caja al centavo."
+      "titulo": "Punto de venta",
+      "descripcion": "Registra pagos en efectivo, QR y mixtos de forma ágil desde el navegador."
     },
     {
-      "titulo": "Inventario con Costo Promedio Ponderado (CPP)",
-      "descripcion": "Calcula tu margen de ganancia real automáticamente cada vez que reabasteces insumos o mercadería a diferentes precios de compra."
+      "titulo": "Control de cajas",
+      "descripcion": "Detecta faltantes y sobrantes por cajero y turno al instante."
     },
     {
-      "titulo": "Control de usuarios y permisos por rol",
-      "descripcion": "Tus cajeros cobran rápido sin acceso a tus costos ni reportes globales; tú como administrador mantienes el control de aperturas, cierres y anulaciones."
+      "titulo": "Inventario automático",
+      "descripcion": "Descuenta los ingredientes utilizados en cada venta sin conteos manuales."
     },
     {
-      "titulo": "Rápido y local-first: no te frena la falta de internet",
-      "descripcion": "Funciona directo en tu equipo para una atención inmediata en el mostrador. Sigue cobrando y registrando ventas aunque se caiga la red local."
+      "titulo": "Recetas y combos",
+      "descripcion": "Controla costos, ingredientes y personalizaciones en cada plato o bebida."
+    },
+    {
+      "titulo": "Inteligencia comercial",
+      "descripcion": "Identifica productos rentables y horarios de mayor venta para decidir mejor."
+    },
+    {
+      "titulo": "Simulador de rentabilidad",
+      "descripcion": "Calcula precios sugeridos y puntos de equilibrio antes de cambiar tu carta."
+    },
+    {
+      "titulo": "Gestión de restaurantes",
+      "descripcion": "Administra mesas, división de cuentas y pedidos para recoger en un solo flujo."
+    },
+    {
+      "titulo": "Reportes",
+      "descripcion": "Consulta resultados del negocio y descarga informes listos para tu contador."
     }
   ],
   "quienesSomos": {
     "titulo": "Quiénes somos",
-    "subtitulo": "Creamos herramientas claras y rápidas para que los pequeños negocios en Bolivia sepan exactamente cuánto venden, cuánto gastan y cuánto ganan.",
+    "subtitulo": "Creamos herramientas claras en la nube para que cafeterías, restaurantes y comercios en Bolivia sepan exactamente cómo rinde cada turno.",
     "parrafos": [
-      "AdmiCash nació viendo el día a día en mostradores reales: cuadernos tachados, mezclas de efectivo con pagos por QR y compras de proveedores con precios que cambian cada semana.",
-      "La mayoría de los sistemas están hechos para grandes empresas o te obligan a pagar funciones de facturación que no necesitas. Nosotros elegimos el camino opuesto: un sistema directo, liviano y local-first que corre sin complicaciones en la computadora que ya tienes.",
-      "Acompañamos a cada negocio desde la carga inicial de productos hasta su primer cierre de turno, con soporte cercano y en tu mismo idioma."
+      "AdmiCash nació viendo el día a día en mostradores y cocinas reales: cuadernos tachados, mezclas entre efectivo y pagos QR, recetas sin costeo claro y cierres de caja que toman demasiado tiempo.",
+      "Reunimos en una sola plataforma accesible desde el navegador lo que normalmente está separado: punto de venta, control de cajas, descuento automático de ingredientes, recetas y análisis de rentabilidad.",
+      "Acompañamos a cada negocio en la puesta en marcha de sus productos, recetas y turnos para que desde el primer día tenga visibilidad real de su caja y su margen."
     ],
     "pilares": [
       {
         "titulo": "Pensado para Bolivia",
-        "descripcion": "Diseñado alrededor del uso real de Efectivo y pagos QR en el mostrador diario."
+        "descripcion": "Diseñado para el cobro diario con efectivo, QR y pagos mixtos en cafeterías, restaurantes y comercios."
       },
       {
-        "titulo": "Tus datos en tu equipo",
-        "descripcion": "Arquitectura local-first: velocidad inmediata y continuidad aunque falle tu conexión."
+        "titulo": "Todo desde el navegador",
+        "descripcion": "Plataforma en la nube lista para operar ventas, mesas, inventario y reportes desde cualquier equipo."
       },
       {
-        "titulo": "Acompañamiento directo",
-        "descripcion": "Soporte cercano por WhatsApp para ayudarte a configurar, cargar tu inventario y resolver dudas."
+        "titulo": "Decisiones con números reales",
+        "descripcion": "Del control por turno al simulador de rentabilidad y reportes listos para tu contador."
       }
     ]
   },
   "negocios": [
     "Cafeterías y barras",
-    "Tiendas de barrio",
-    "Comedores y snacks",
+    "Restaurantes y comedores",
     "Heladerías y pastelerías",
-    "Minimarkets",
-    "Bazares y librerías"
+    "Tiendas y minimarkets",
+    "Comida rápida y para llevar",
+    "Comercios y bazares"
   ],
   "comoFunciona": [
     {
       "paso": "01",
-      "titulo": "Carga tus productos y stock inicial",
-      "descripcion": "Registra tus artículos con su costo de compra y precio de venta en minutos, listo para empezar la jornada."
+      "titulo": "Configura tu catálogo, recetas y precios",
+      "descripcion": "Carga tus productos, combos e ingredientes y usa el simulador de rentabilidad para validar tus márgenes."
     },
     {
       "paso": "02",
-      "titulo": "Cobra en mostrador por Efectivo o QR",
-      "descripcion": "Tus cajeros marcan los productos con pocos clics, el sistema actualiza el inventario y clasifica el ingreso al instante."
+      "titulo": "Cobra en mostrador o gestiona tus mesas",
+      "descripcion": "Registra ventas en efectivo, QR o pagos mixtos, divide cuentas o atiende pedidos para recoger mientras el stock se descuenta solo."
     },
     {
       "paso": "03",
-      "titulo": "Cierra turno sin descuadres",
-      "descripcion": "Compara el dinero real en caja con el resumen del sistema: total en efectivo por un lado y transferencias QR por el otro."
+      "titulo": "Cierra caja y revisa tu rentabilidad",
+      "descripcion": "Verifica si hubo faltantes o sobrantes por cajero, identifica tus productos más rentables y descarga reportes para tu contador."
     }
   ],
   "faq": [
     {
-      "pregunta": "¿Necesito conexión permanente a internet para usar AdmiCash?",
-      "respuesta": "No. Al ser un sistema local-first, AdmiCash funciona directamente en la computadora de tu negocio, garantizando rapidez y continuidad incluso si no hay conexión a internet."
+      "pregunta": "¿Necesito instalar algún programa especial para usar AdmiCash?",
+      "respuesta": "No. AdmiCash es una plataforma en la nube accesible directamente desde el navegador de tu computadora o punto de venta."
     },
     {
-      "pregunta": "¿AdmiCash sirve si mi negocio no emite factura?",
-      "respuesta": "Sí, está optimizado específicamente para pequeños negocios, régimen simplificado y comercios que necesitan control estricto de dinero, mermas y stock sin la carga técnica de la facturación electrónica."
+      "pregunta": "¿Cómo funciona el control de cajas por cajero y turno?",
+      "respuesta": "Cada venta queda registrada con su método de pago (efectivo, QR o mixto). Al cerrar el turno, el sistema te muestra el detalle esperado y detecta automáticamente si hay faltantes o sobrantes."
     },
     {
-      "pregunta": "¿Cómo ayuda el sistema a conciliar los cobros por QR?",
-      "respuesta": "Cada venta se clasifica según el método de pago. Al momento del arqueo, el sistema te muestra exactamente cuánto dinero físico debe haber en caja y cuánto debes verificar en tus cuentas bancarias por cobros QR."
+      "pregunta": "¿Puedo controlar ingredientes de recetas, combos y personalizaciones?",
+      "respuesta": "Sí. Puedes armar recetas y combos con sus ingredientes y personalizaciones; cada venta descuenta automáticamente las cantidades correspondientes de tu inventario."
     },
     {
-      "pregunta": "¿Por qué es importante el Costo Promedio Ponderado (CPP) para mi negocio?",
-      "respuesta": "Porque los precios de compra a proveedores suelen variar. El CPP recalcula automáticamente el valor de tu stock para que sepas con exactitud tu margen de ganancia real y no vendas por debajo del costo."
+      "pregunta": "¿Qué incluye la parte de rentabilidad y reportes?",
+      "respuesta": "Incluye inteligencia comercial para ver tus productos más rentables y horarios pico, un simulador de rentabilidad para calcular precios sugeridos y puntos de equilibrio, y reportes descargables para tu contador."
     }
   ]
 }
