@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Banknote, CheckCircle2, QrCode, RotateCcw } from "lucide-react";
+import { Banknote, EyeOff, QrCode, RotateCcw } from "lucide-react";
 
 type Metodo = "efectivo" | "qr";
 
@@ -24,7 +24,7 @@ const PRODUCTOS_RAPIDOS = [
   { nombre: "Combo mesa", precio: 42 },
 ];
 
-const CAJA_INICIAL = 150;
+const FONDO_INICIAL = 150;
 
 function formatBs(valor: number) {
   return `Bs ${valor.toFixed(2)}`;
@@ -42,8 +42,9 @@ export function ArqueoPreview() {
     .filter((v) => v.metodo === "qr")
     .reduce((acc, v) => acc + v.monto, 0);
 
-  const totalGaveta = CAJA_INICIAL + totalEfectivoVentas;
+  const efectivoEsperado = FONDO_INICIAL + totalEfectivoVentas;
   const totalGeneral = totalEfectivoVentas + totalQr;
+  const movimientosVisibles = ventas.slice(0, 4);
 
   function registrarVenta(producto: string, monto: number) {
     setVentas((prev) => [
@@ -59,37 +60,42 @@ export function ArqueoPreview() {
 
   return (
     <div
-      className="overflow-hidden rounded-2xl border border-border bg-white shadow-[0_18px_50px_-24px_rgba(15,36,32,0.22)]"
-      aria-label="Simulador interactivo de arqueo de caja separado entre Efectivo y QR"
+      className="overflow-hidden rounded-2xl border border-border bg-white shadow-[0_18px_50px_-24px_rgba(4,38,56,0.22)]"
+      aria-label="Simulación ilustrativa de registro de ventas y cierre de turno"
     >
       {/* Barra superior del turno */}
       <div className="flex items-center justify-between border-b border-border px-5 py-3.5">
         <div>
-          <p className="text-sm font-semibold text-ink">Cierre de turno · Hoy</p>
-          <p className="text-xs text-ink-muted">
-            Caja inicial: <span className="tabular-nums font-medium">{formatBs(CAJA_INICIAL)}</span>
+          <div className="flex items-center gap-2">
+            <p className="text-sm font-semibold text-ink">Ejemplo de turno</p>
+            <span className="rounded-full bg-paper px-2 py-0.5 text-[11px] font-medium text-ink-muted ring-1 ring-border">
+              Simulación ilustrativa
+            </span>
+          </div>
+          <p className="mt-0.5 text-xs text-ink-muted">
+            Fondo inicial: <span className="tabular-nums font-medium">{formatBs(FONDO_INICIAL)}</span>
           </p>
         </div>
         <button
           type="button"
           onClick={reiniciar}
           className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium text-ink-muted transition-colors hover:bg-muted hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-          title="Reiniciar ejemplo"
+          title="Reiniciar simulación"
         >
           <RotateCcw className="size-3.5" aria-hidden="true" />
           Reiniciar
         </button>
       </div>
 
-      {/* Totales separados Efectivo vs QR */}
+      {/* Totales esperados separados Efectivo vs QR */}
       <div className="grid grid-cols-2 divide-x divide-border border-b border-border">
         <div className="bg-emerald-soft/45 p-5">
           <div className="flex items-center gap-2 text-emerald-brand-dark">
             <Banknote className="size-4 shrink-0" aria-hidden="true" />
-            <span className="text-xs font-semibold">Efectivo en gaveta</span>
+            <span className="text-xs font-semibold">Efectivo esperado</span>
           </div>
           <p className="mt-2 text-2xl font-bold tracking-tight text-ink tabular-nums sm:text-3xl">
-            {formatBs(totalGaveta)}
+            {formatBs(efectivoEsperado)}
           </p>
           <p className="mt-1 text-xs text-ink-muted tabular-nums">
             Ventas: {formatBs(totalEfectivoVentas)}
@@ -99,13 +105,13 @@ export function ArqueoPreview() {
         <div className="bg-cobalt-soft/45 p-5">
           <div className="flex items-center gap-2 text-cobalt-qr">
             <QrCode className="size-4 shrink-0" aria-hidden="true" />
-            <span className="text-xs font-semibold">Cobros por QR</span>
+            <span className="text-xs font-semibold">QR registrados</span>
           </div>
           <p className="mt-2 text-2xl font-bold tracking-tight text-ink tabular-nums sm:text-3xl">
             {formatBs(totalQr)}
           </p>
           <p className="mt-1 text-xs text-ink-muted">
-            Por verificar en banco
+            Por conciliar con tu banco
           </p>
         </div>
       </div>
@@ -114,7 +120,7 @@ export function ArqueoPreview() {
       <div className="border-b border-border bg-paper/70 px-5 py-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <p className="text-xs font-medium text-ink-muted">
-            Prueba registrar una venta:
+            Simula una venta para ver el cálculo:
           </p>
           <div
             className="inline-flex rounded-lg border border-border bg-white p-0.5"
@@ -167,8 +173,14 @@ export function ArqueoPreview() {
 
       {/* Últimos movimientos */}
       <div className="px-5 py-3.5">
-        <ul className="max-h-36 space-y-2 overflow-y-auto pr-1">
-          {ventas.slice(0, 4).map((venta) => (
+        <div className="mb-2 flex items-center justify-between text-[11px] text-ink-muted">
+          <span>
+            Mostrando últimos {movimientosVisibles.length} de {ventas.length} movimientos
+          </span>
+          <span className="tabular-nums">Total ventas: {formatBs(totalGeneral)}</span>
+        </div>
+        <ul className="max-h-32 space-y-2 overflow-y-auto pr-1">
+          {movimientosVisibles.map((venta) => (
             <li
               key={venta.id}
               className="flex items-center justify-between text-sm"
@@ -203,14 +215,11 @@ export function ArqueoPreview() {
         </ul>
       </div>
 
-      {/* Pie de resumen */}
-      <div className="flex items-center justify-between border-t border-border bg-ink px-5 py-3 text-white">
-        <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-200">
-          <CheckCircle2 className="size-4" aria-hidden="true" />
-          Caja cuadrada sin mezclas
-        </span>
-        <span className="text-sm font-semibold tabular-nums">
-          Vendido: {formatBs(totalGeneral)}
+      {/* Pie explicando arqueo ciego real */}
+      <div className="flex items-center justify-between gap-3 border-t border-border bg-ink px-5 py-3 text-white">
+        <span className="inline-flex items-center gap-1.5 text-xs text-emerald-200">
+          <EyeOff className="size-4 shrink-0" aria-hidden="true" />
+          En AdmiCash real, el cajero declara el efectivo en arqueo ciego
         </span>
       </div>
     </div>

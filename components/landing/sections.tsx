@@ -100,11 +100,11 @@ export function FeaturesSection({ features }: { features: FeatureItem[] }) {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <h2 className="text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-            Todo en una sola plataforma desde el navegador
+            Todo en una sola plataforma en la nube
           </h2>
           <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
-            Integra ventas, inventario, administración y análisis de rentabilidad para
-            tu cafetería, restaurante o comercio.
+            Accede desde un navegador compatible con conexión a internet para
+            integrar ventas, inventario, administración y rentabilidad.
           </p>
         </div>
 
@@ -190,8 +190,7 @@ export function HowItWorksSection({
             Cómo funciona en el día a día
           </h2>
           <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
-            Tres pasos simples para controlar tu caja, inventario y márgenes desde el
-            primer turno.
+            Tres pasos claros para operar ventas, existencias y cierres de caja.
           </p>
         </div>
 

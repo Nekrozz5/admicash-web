@@ -2,87 +2,86 @@
   "hero": {
     "badge": "Sistema POS en la nube para Bolivia",
     "titulo": "Controla tu caja y descubre qué productos te dejan más margen",
-    "subtitulo": "AdmiCash es un sistema de punto de venta en la nube para cafeterías, restaurantes y comercios en Bolivia. Integra ventas, inventario, administración y análisis de rentabilidad en una sola plataforma desde el navegador.",
+    "subtitulo": "AdmiCash es un sistema de punto de venta en la nube para cafeterías, restaurantes y comercios en Bolivia. Integra ventas, inventario, administración y análisis de rentabilidad en una sola plataforma, accesible desde un navegador compatible.",
     "ctaPrimario": "Solicitar una demo",
     "ctaSecundario": "Ver funcionalidades",
     "puntos": [
-      "Accesible desde el navegador",
+      "En la nube con conexión a internet",
       "Pagos en efectivo, QR y mixtos",
-      "Control de cajas, recetas y rentabilidad"
+      "Arqueo ciego, recetas y rentabilidad"
     ]
   },
   "tresPreguntas": {
     "titulo": "Responde cada día las tres preguntas clave de tu negocio",
-    "subtitulo": "Sin planillas sueltas ni suposiciones al final de la jornada.",
+    "subtitulo": "Información ordenada a partir de tus ventas, costos e inventario registrados.",
     "items": [
       {
         "pregunta": "¿Cuadró mi caja?",
-        "respuesta": "Detecta faltantes y sobrantes por cajero y turno separando efectivo, QR y pagos mixtos."
+        "respuesta": "Detecta faltantes y sobrantes al finalizar cada turno mediante el arqueo ciego, separando efectivo, QR y pagos mixtos."
       },
       {
         "pregunta": "¿Qué necesito reponer?",
-        "respuesta": "Cada venta descuenta automáticamente los ingredientes y productos utilizados de tu inventario."
+        "respuesta": "Actualiza automáticamente las existencias de productos e ingredientes configurados al confirmar cada venta y revisa alertas de reposición."
       },
       {
         "pregunta": "¿Qué productos me dejan más ganancia?",
-        "respuesta": "Identifica tus productos más rentables, horarios de mayor venta y precios sugeridos."
+        "respuesta": "Analiza el margen bruto según tus costos y ventas registradas, identifica horarios de mayor venta y estima precios sugeridos."
       }
     ]
   },
   "features": [
     {
       "titulo": "Punto de venta",
-      "descripcion": "Registra pagos en efectivo, QR y mixtos de forma ágil desde el navegador."
+      "descripcion": "Registra pagos en efectivo, QR y mixtos desde un navegador compatible con conexión a internet."
     },
     {
-      "titulo": "Control de cajas",
-      "descripcion": "Detecta faltantes y sobrantes por cajero y turno al instante."
+      "titulo": "Control de cajas y arqueo ciego",
+      "descripcion": "Detecta faltantes y sobrantes al finalizar cada turno mediante el arqueo ciego y administra múltiples cajas."
     },
     {
       "titulo": "Inventario automático",
-      "descripcion": "Descuenta los ingredientes utilizados en cada venta sin conteos manuales."
+      "descripcion": "Actualiza automáticamente las existencias de productos e ingredientes configurados al confirmar cada venta, con alertas de reposición y control de mermas."
     },
     {
-      "titulo": "Recetas y combos",
-      "descripcion": "Controla costos, ingredientes y personalizaciones en cada plato o bebida."
+      "titulo": "Recetas, combos y proveedores",
+      "descripcion": "Controla costos, ingredientes, personalizaciones e historial de precios de proveedores."
     },
     {
       "titulo": "Inteligencia comercial",
-      "descripcion": "Identifica productos rentables y horarios de mayor venta para decidir mejor."
+      "descripcion": "Analiza el margen bruto de tus productos según los costos y las ventas registradas, e identifica horarios de mayor venta."
     },
     {
       "titulo": "Simulador de rentabilidad",
-      "descripcion": "Calcula precios sugeridos y puntos de equilibrio antes de cambiar tu carta."
+      "descripcion": "Estima precios de venta y puntos de equilibrio según tus costos y gastos configurados."
     },
     {
       "titulo": "Gestión de restaurantes",
-      "descripcion": "Administra mesas, división de cuentas y pedidos para recoger en un solo flujo."
+      "descripcion": "Administra mesas, división de cuentas y pedidos para recoger desde un mismo flujo."
     },
     {
-      "titulo": "Reportes",
-      "descripcion": "Consulta resultados del negocio y descarga informes listos para tu contador."
+      "titulo": "Reportes y auditoría",
+      "descripcion": "Descarga información de ventas, compras y movimientos para facilitar el trabajo de tu contador, con autorización de descuentos y auditoría de anulaciones."
     }
   ],
   "quienesSomos": {
     "titulo": "Quiénes somos",
-    "subtitulo": "Creamos herramientas claras en la nube para que cafeterías, restaurantes y comercios en Bolivia sepan exactamente cómo rinde cada turno.",
+    "subtitulo": "AdmiCash es una plataforma en la nube desarrollada para ayudar a cafeterías, restaurantes y comercios en Bolivia a ordenar su operación diaria.",
     "parrafos": [
-      "AdmiCash nació viendo el día a día en mostradores y cocinas reales: cuadernos tachados, mezclas entre efectivo y pagos QR, recetas sin costeo claro y cierres de caja que toman demasiado tiempo.",
-      "Reunimos en una sola plataforma accesible desde el navegador lo que normalmente está separado: punto de venta, control de cajas, descuento automático de ingredientes, recetas y análisis de rentabilidad.",
-      "Acompañamos a cada negocio en la puesta en marcha de sus productos, recetas y turnos para que desde el primer día tenga visibilidad real de su caja y su margen."
+      "Integramos en un solo sistema el registro de ventas, el control de cajas con arqueo ciego, el descuento de ingredientes por recetas y el análisis de rentabilidad según los costos configurados en tu negocio.",
+      "Nuestro objetivo es que el propietario cuente con información clara de sus turnos, existencias y márgenes sin depender de planillas dispersas."
     ],
     "pilares": [
       {
-        "titulo": "Pensado para Bolivia",
-        "descripcion": "Diseñado para el cobro diario con efectivo, QR y pagos mixtos en cafeterías, restaurantes y comercios."
+        "titulo": "Diseñado para Bolivia",
+        "descripcion": "Pensado para el cobro diario con efectivo, pagos QR y pagos mixtos en mostrador y mesas."
       },
       {
-        "titulo": "Todo desde el navegador",
-        "descripcion": "Plataforma en la nube lista para operar ventas, mesas, inventario y reportes desde cualquier equipo."
+        "titulo": "Acceso en la nube",
+        "descripcion": "Accede desde un navegador compatible con conexión a internet y vincula tus cajas o terminales."
       },
       {
-        "titulo": "Decisiones con números reales",
-        "descripcion": "Del control por turno al simulador de rentabilidad y reportes listos para tu contador."
+        "titulo": "Control y trazabilidad",
+        "descripcion": "Arqueo ciego por turno, control de mermas, autorización de descuentos y auditoría de anulaciones."
       }
     ]
   },
@@ -91,42 +90,50 @@
     "Restaurantes y comedores",
     "Heladerías y pastelerías",
     "Tiendas y minimarkets",
-    "Comida rápida y para llevar",
+    "Pedidos para recoger",
     "Comercios y bazares"
   ],
   "comoFunciona": [
     {
       "paso": "01",
-      "titulo": "Configura tu catálogo, recetas y precios",
-      "descripcion": "Carga tus productos, combos e ingredientes y usa el simulador de rentabilidad para validar tus márgenes."
+      "titulo": "Configura tu catálogo, costos y recetas",
+      "descripcion": "Carga tus productos, combos, ingredientes y gastos para calcular márgenes y puntos de equilibrio en el simulador."
     },
     {
       "paso": "02",
-      "titulo": "Cobra en mostrador o gestiona tus mesas",
-      "descripcion": "Registra ventas en efectivo, QR o pagos mixtos, divide cuentas o atiende pedidos para recoger mientras el stock se descuenta solo."
+      "titulo": "Registra ventas en mostrador o mesas",
+      "descripcion": "Cobra en efectivo, QR o pagos mixtos, administra mesas o pedidos para recoger y actualiza tu inventario al confirmar cada venta."
     },
     {
       "paso": "03",
-      "titulo": "Cierra caja y revisa tu rentabilidad",
-      "descripcion": "Verifica si hubo faltantes o sobrantes por cajero, identifica tus productos más rentables y descarga reportes para tu contador."
+      "titulo": "Cierra turno con arqueo ciego y revisa reportes",
+      "descripcion": "El cajero declara el efectivo contado para detectar faltantes o sobrantes, y tú descargas informes de ventas, compras y movimientos para tu contador."
     }
   ],
   "faq": [
     {
-      "pregunta": "¿Necesito instalar algún programa especial para usar AdmiCash?",
-      "respuesta": "No. AdmiCash es una plataforma en la nube accesible directamente desde el navegador de tu computadora o punto de venta."
+      "pregunta": "¿Necesito conexión a internet?",
+      "respuesta": "Sí. AdmiCash funciona en la nube y requiere conexión a internet para operar."
     },
     {
-      "pregunta": "¿Cómo funciona el control de cajas por cajero y turno?",
-      "respuesta": "Cada venta queda registrada con su método de pago (efectivo, QR o mixto). Al cerrar el turno, el sistema te muestra el detalle esperado y detecta automáticamente si hay faltantes o sobrantes."
+      "pregunta": "¿AdmiCash verifica automáticamente los pagos QR?",
+      "respuesta": "AdmiCash registra los pagos QR y permite conciliarlos durante el cierre de caja. La confirmación del abono se realiza desde la aplicación bancaria."
     },
     {
-      "pregunta": "¿Puedo controlar ingredientes de recetas, combos y personalizaciones?",
-      "respuesta": "Sí. Puedes armar recetas y combos con sus ingredientes y personalizaciones; cada venta descuenta automáticamente las cantidades correspondientes de tu inventario."
+      "pregunta": "¿AdmiCash emite facturas electrónicas?",
+      "respuesta": "Actualmente permite generar recibos internos sin valor fiscal. La integración de facturación electrónica continúa en proceso de validación."
     },
     {
-      "pregunta": "¿Qué incluye la parte de rentabilidad y reportes?",
-      "respuesta": "Incluye inteligencia comercial para ver tus productos más rentables y horarios pico, un simulador de rentabilidad para calcular precios sugeridos y puntos de equilibrio, y reportes descargables para tu contador."
+      "pregunta": "¿Cómo funciona el control de cajas por turno?",
+      "respuesta": "Al finalizar el turno se realiza un arqueo ciego: el cajero declara el efectivo físico contado y el sistema lo compara con los ingresos registrados para detectar faltantes o sobrantes."
+    },
+    {
+      "pregunta": "¿Puedo controlar ingredientes de recetas, combos y mermas?",
+      "respuesta": "Sí. Puedes configurar recetas, combos y personalizaciones para descontar ingredientes al confirmar cada venta, además de registrar mermas y consultar alertas de reposición."
+    },
+    {
+      "pregunta": "¿Qué incluyen el simulador de rentabilidad y los reportes?",
+      "respuesta": "El simulador estima precios de venta y puntos de equilibrio según tus costos y gastos configurados, y los reportes te permiten descargar ventas, compras y movimientos para tu contador."
     }
   ]
 }
