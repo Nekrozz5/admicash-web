@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   Boxes,
   Calculator,
@@ -21,6 +22,7 @@ import {
 } from "@/components/ui/accordion";
 import { buttonVariants } from "@/components/ui/button";
 import { BrandMark } from "@/components/landing/navbar";
+import { Reveal } from "@/components/landing/reveal";
 import { SITE, getWhatsAppUrl } from "@/lib/site";
 import { cn } from "cn";
 
@@ -76,16 +78,15 @@ export function ThreeQuestionsSection({ data }: { data: TresPreguntasData }) {
         </div>
 
         <div className="mt-10 grid gap-6 md:grid-cols-3">
-          {data.items.map((item) => (
-            <div
-              key={item.pregunta}
-              className="rounded-xl border border-border bg-white p-6"
-            >
-              <h3 className="text-lg font-bold text-ink">{item.pregunta}</h3>
-              <p className="mt-2.5 text-sm leading-relaxed text-ink-muted sm:text-base">
-                {item.respuesta}
-              </p>
-            </div>
+          {data.items.map((item, idx) => (
+            <Reveal key={item.pregunta} delayMs={idx * 70}>
+              <div className="h-full rounded-xl border border-border bg-white p-6 transition-shadow hover:shadow-sm">
+                <h3 className="text-lg font-bold text-ink">{item.pregunta}</h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-ink-muted sm:text-base">
+                  {item.respuesta}
+                </p>
+              </div>
+            </Reveal>
           ))}
         </div>
       </div>
@@ -111,22 +112,21 @@ export function FeaturesSection({ features }: { features: FeatureItem[] }) {
           {features.map((feature, index) => {
             const Icon = FEATURE_ICONS[index] ?? Check;
             return (
-              <div
-                key={feature.titulo}
-                className="flex gap-4 border-t border-border pt-6"
-              >
-                <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-emerald-soft text-emerald-brand-dark">
-                  <Icon className="size-5" aria-hidden="true" />
+              <Reveal key={feature.titulo} delayMs={(index % 2) * 70}>
+                <div className="flex gap-4 border-t border-border pt-6">
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-emerald-soft text-emerald-brand-dark">
+                    <Icon className="size-5" aria-hidden="true" />
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-semibold leading-snug text-ink">
+                      {feature.titulo}
+                    </h3>
+                    <p className="mt-2 max-w-prose text-sm leading-relaxed text-ink-muted sm:text-base">
+                      {feature.descripcion}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h3 className="text-lg font-semibold leading-snug text-ink">
-                    {feature.titulo}
-                  </h3>
-                  <p className="mt-2 max-w-prose text-sm leading-relaxed text-ink-muted sm:text-base">
-                    {feature.descripcion}
-                  </p>
-                </div>
-              </div>
+              </Reveal>
             );
           })}
         </div>
@@ -196,21 +196,20 @@ export function HowItWorksSection({
         </div>
 
         <ol className="mt-12 grid gap-8 md:grid-cols-3">
-          {pasos.map((item) => (
-            <li
-              key={item.paso}
-              className="flex flex-col rounded-xl border border-border bg-white p-6"
-            >
-              <span className="text-sm font-bold text-emerald-brand tabular-nums">
-                Paso {item.paso}
-              </span>
-              <h3 className="mt-3 text-lg font-semibold leading-snug text-ink">
-                {item.titulo}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-                {item.descripcion}
-              </p>
-            </li>
+          {pasos.map((item, idx) => (
+            <Reveal key={item.paso} delayMs={idx * 80}>
+              <li className="flex h-full flex-col rounded-xl border border-border bg-white p-6 transition-shadow hover:shadow-sm">
+                <span className="text-sm font-bold text-emerald-brand tabular-nums">
+                  Paso {item.paso}
+                </span>
+                <h3 className="mt-3 text-lg font-semibold leading-snug text-ink">
+                  {item.titulo}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+                  {item.descripcion}
+                </p>
+              </li>
+            </Reveal>
           ))}
         </ol>
 
@@ -309,24 +308,29 @@ export function CtaAndFooter() {
               <h3 className="text-sm font-semibold text-ink">Secciones</h3>
               <ul className="mt-3 space-y-2 text-sm text-ink-muted">
                 <li>
-                  <a href="#beneficios" className="hover:text-ink">
+                  <Link href="/inicio" className="hover:text-ink">
+                    Inicio
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/beneficios" className="hover:text-ink">
                     Beneficios
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#quienes-somos" className="hover:text-ink">
+                  <Link href="/quienes-somos" className="hover:text-ink">
                     Quiénes somos
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#como-funciona" className="hover:text-ink">
+                  <Link href="/como-funciona" className="hover:text-ink">
                     Cómo funciona
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#preguntas" className="hover:text-ink">
+                  <Link href="/preguntas" className="hover:text-ink">
                     Preguntas frecuentes
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
